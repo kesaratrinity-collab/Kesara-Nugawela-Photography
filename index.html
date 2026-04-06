@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesara Nugawela Photography</title>
+    <meta name="description" content="Professional photography services by Kesara Nugawela. Weddings, Portraits, Landscapes, and more.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        dark: '#0a0a0a',
+                        darker: '#050505',
+                        light: '#f5f5f5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-dark text-light font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-dark/80 border-b border-white/10" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-2xl tracking-widest text-gold font-semibold uppercase">
+                        Kesara Nugawela
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gold hover:text-white transition-colors duration-300 text-sm tracking-widest uppercase">Home</a>
+                    <a href="gallery.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Gallery</a>
+                    <a href="about.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">About</a>
+                    <a href="booking.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Book Now</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Contact</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-darker border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-gold font-medium uppercase tracking-wider">Home</a>
+                <a href="gallery.html" class="block px-3 py-2 text-gray-300 hover:text-gold font-medium uppercase tracking-wider">Gallery</a>
+                <a href="about.html" class="block px-3 py-2 text-gray-300 hover:text-gold font-medium uppercase tracking-wider">About</a>
+                <a href="booking.html" class="block px-3 py-2 text-gray-300 hover:text-gold font-medium uppercase tracking-wider">Book Now</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-300 hover:text-gold font-medium uppercase tracking-wider">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Background Image Placeholder (Uses Unsplash for now, can be replaced) -->
+            <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?q=80&w=2000&auto=format&fit=crop" alt="Hero Background" class="w-full h-full object-cover opacity-40 hero-zoom">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-dark"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto transform translate-y-10 opacity-0 fade-in-up animation-delay-300">
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white mb-6 tracking-tight leading-tight">
+                Capturing <span class="text-gold italic">Moments</span>,<br> Creating Memories.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 font-light tracking-wide max-w-2xl mx-auto">
+                Sri Lanka's Premium Photography Services. Specializing in Weddings, Portraits, and Lifestyle.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="gallery.html" class="px-8 py-4 border border-gold text-gold hover:bg-gold hover:text-dark transition-all duration-300 uppercase tracking-widest text-sm font-semibold min-w-[200px]">View Portfolio</a>
+                <a href="booking.html" class="px-8 py-4 bg-white text-dark hover:bg-gray-200 transition-all duration-300 uppercase tracking-widest text-sm font-semibold min-w-[200px]">Book a Session</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Categories Section -->
+    <section class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-5xl text-white mb-4">Our Expertise</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1 -->
+                <div class="group relative overflow-hidden cursor-pointer h-96">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" alt="Weddings" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <h3 class="font-serif text-3xl text-white mb-2">Weddings</h3>
+                        <p class="text-gray-300 opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">Timeless memories of your special day.</p>
+                    </div>
+                </div>
+                
+                <!-- Category 2 -->
+                <div class="group relative overflow-hidden cursor-pointer h-96">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop" alt="Portraits" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <h3 class="font-serif text-3xl text-white mb-2">Portraits</h3>
+                        <p class="text-gray-300 opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">Bringing out your true personality.</p>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="group relative overflow-hidden cursor-pointer h-96">
+                    <img src="https://images.unsplash.com/photo-1506744012022-b5f7b233a7ae?q=80&w=800&auto=format&fit=crop" alt="Landscapes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full bg-gradient-to-t from-black to-transparent">
+                        <h3 class="font-serif text-3xl text-white mb-2">Landscapes</h3>
+                        <p class="text-gray-300 opacity-0 transform translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">Nature's beauty captured perfectly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-12 border-t border-white/10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div>
+                    <h3 class="font-serif text-2xl text-gold mb-4 uppercase tracking-widest">Kesara Nugawela</h3>
+                    <p class="text-gray-400 text-sm">Professional Photography Services in Sri Lanka.</p>
+                </div>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="md:text-right">
+                    <p class="text-gray-400 text-sm">&copy; 2026 Kesara Nugawela Photography. <br>All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/94700000000" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all duration-300 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Kesara Nugawela Photography</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        dark: '#0a0a0a',
+                        darker: '#050505',
+                        light: '#f5f5f5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-dark text-light font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-dark/95 border-b border-white/10 shadow-lg" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-2xl tracking-widest text-gold font-semibold uppercase">
+                        Kesara Nugawela
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Home</a>
+                    <a href="gallery.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Gallery</a>
+                    <a href="about.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">About</a>
+                    <a href="booking.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Book Now</a>
+                    <a href="contact.html" class="text-gold hover:text-white transition-colors duration-300 text-sm tracking-widest uppercase">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="pt-32 pb-16 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h1 class="font-serif text-4xl md:text-6xl text-white mb-4">Get In Touch</h1>
+                <p class="text-gray-400 max-w-2xl mx-auto font-light">Let's discuss your next project, occasion, or portrait session.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Contact Info -->
+                <div class="fade-in-up animation-delay-300">
+                    <h3 class="font-serif text-3xl text-gold mb-8">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-2xl text-gold mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="text-white font-medium text-lg">Studio Location</h4>
+                                <p class="text-gray-400">123 Camera Street,<br>Colombo, Sri Lanka</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i class="fas fa-phone-alt text-2xl text-gold mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="text-white font-medium text-lg">Phone</h4>
+                                <p class="text-gray-400">+94 7X XXX XXXX</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-2xl text-gold mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="text-white font-medium text-lg">Email</h4>
+                                <p class="text-gray-400">info@kesaranugawela.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <h4 class="text-white font-medium text-lg mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 rounded-full border border-gray-600 flex items-center justify-center text-gray-300 hover:bg-gold hover:text-dark hover:border-gold transition-all duration-300"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="w-12 h-12 rounded-full border border-gray-600 flex items-center justify-center text-gray-300 hover:bg-gold hover:text-dark hover:border-gold transition-all duration-300"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://wa.me/94700000000" class="w-12 h-12 rounded-full border border-gray-600 flex items-center justify-center text-gray-300 hover:bg-green-500 hover:text-white hover:border-green-500 transition-all duration-300"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-darker p-8 rounded-lg border border-white/5 shadow-2xl fade-in-up animation-delay-300">
+                    <form onsubmit="event.preventDefault(); alert('Message sent! (Mockup)');">
+                        <div class="mb-6">
+                            <label class="block text-gray-400 text-sm font-medium mb-2" for="name">Name</label>
+                            <input type="text" id="name" class="w-full bg-dark border border-gray-700 text-white rounded px-4 py-3 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-colors" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-400 text-sm font-medium mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full bg-dark border border-gray-700 text-white rounded px-4 py-3 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-colors" required>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-gray-400 text-sm font-medium mb-2" for="subject">Subject</label>
+                            <select id="subject" class="w-full bg-dark border border-gray-700 text-white rounded px-4 py-3 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-colors">
+                                <option value="wedding">Wedding Inquiry</option>
+                                <option value="portrait">Portrait Session</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-8">
+                            <label class="block text-gray-400 text-sm font-medium mb-2" for="message">Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-dark border border-gray-700 text-white rounded px-4 py-3 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-colors" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gold text-dark font-semibold py-4 uppercase tracking-widest hover:bg-white transition-colors duration-300">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/94700000000" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all duration-300 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-6 border-t border-white/10 mt-auto text-center">
+        <p class="text-gray-400 text-sm">&copy; 2026 Kesara Nugawela. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

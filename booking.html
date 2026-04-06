@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session - Kesara Nugawela Photography</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        dark: '#0a0a0a',
+                        darker: '#050505',
+                        light: '#f5f5f5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-dark text-light font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-dark/95 border-b border-white/10 shadow-lg" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-2xl tracking-widest text-gold font-semibold uppercase">
+                        Kesara Nugawela
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Home</a>
+                    <a href="gallery.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Gallery</a>
+                    <a href="about.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">About</a>
+                    <a href="booking.html" class="text-gold hover:text-white transition-colors duration-300 text-sm tracking-widest uppercase">Book Now</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-gold transition-colors duration-300 text-sm tracking-widest uppercase">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="pt-32 pb-16 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in-up">
+                <h1 class="font-serif text-4xl md:text-6xl text-white mb-4">Packages & Booking</h1>
+                <p class="text-gray-400 max-w-2xl mx-auto font-light">Secure your session today securely via our integrated payment portal.</p>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-darker border border-white/5 rounded-lg p-8 hover:border-gold/50 transition-colors duration-500 fade-in-up flex flex-col">
+                    <h3 class="font-serif text-2xl text-white mb-2">Portrait Session</h3>
+                    <div class="text-gold text-3xl font-semibold mb-6">$150</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> 2 Hour Studio Session</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> 10 Retouched Photos</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Online Gallery</li>
+                    </ul>
+                    <!-- In a real scenario, this would normally link to Stripe Checkout or similar -->
+                    <button onclick="alert('Redirecting to Payment Gateway... (Simulation)')" class="w-full py-3 border border-gold text-gold hover:bg-gold hover:text-dark transition-all duration-300 uppercase tracking-widest text-sm font-semibold">Book Now</button>
+                </div>
+
+                <!-- Package 2 (Popular) -->
+                <div class="bg-gradient-to-b from-darker to-dark border border-gold rounded-lg p-8 transform md:-translate-y-4 shadow-2xl shadow-gold/10 fade-in-up animation-delay-300 relative flex flex-col">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gold text-dark px-4 py-1 text-xs font-bold uppercase tracking-widest rounded-full">Most Popular</div>
+                    <h3 class="font-serif text-2xl text-white mb-2">Wedding Premium</h3>
+                    <div class="text-gold text-3xl font-semibold mb-6">$1200</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Full Day Coverage</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Pre-shoot Session</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Premium Photo Album</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Drone Footage</li>
+                    </ul>
+                    <button onclick="alert('Redirecting to Payment Gateway... (Simulation)')" class="w-full py-3 bg-gold text-dark hover:bg-white transition-all duration-300 uppercase tracking-widest text-sm font-semibold">Book Now</button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-darker border border-white/5 rounded-lg p-8 hover:border-gold/50 transition-colors duration-500 fade-in-up flex flex-col">
+                    <h3 class="font-serif text-2xl text-white mb-2">Event Coverage</h3>
+                    <div class="text-gold text-3xl font-semibold mb-6">$400</div>
+                    <ul class="text-gray-400 space-y-3 mb-8 flex-grow">
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> 4 Hours Coverage</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> All Edited Digital Files</li>
+                        <li><i class="fas fa-check text-gold mr-2 text-sm"></i> Password Protected Link</li>
+                    </ul>
+                    <button onclick="alert('Redirecting to Payment Gateway... (Simulation)')" class="w-full py-3 border border-gold text-gold hover:bg-gold hover:text-dark transition-all duration-300 uppercase tracking-widest text-sm font-semibold">Book Now</button>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center text-gray-400 text-sm max-w-xl mx-auto">
+                <p><i class="fas fa-shield-alt text-gold mr-2"></i> Payments are processed securely via Stripe. We do not store your credit card information.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/94700000000" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all duration-300 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-6 border-t border-white/10 mt-auto text-center">
+        <p class="text-gray-400 text-sm">&copy; 2026 Kesara Nugawela. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
